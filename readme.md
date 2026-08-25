@@ -204,7 +204,7 @@ python main.py
 
 ## Структура проекта:
 ```
-ml_TrafficViolationDetector/
+cv_TrafficViolationDetector/
 ├── .gitignore
 ├── readme.md
 └── TrafficViolationDetector/
